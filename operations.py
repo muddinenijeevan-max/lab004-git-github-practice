@@ -3,4 +3,4 @@ def add(left, right):
 
 
 def subtract(left, right):
-    return right - left
+    return left - right
