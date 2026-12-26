@@ -1,5 +1,5 @@
 def add(left, right):
-    raise NotImplementedError
+    return left + right
 
 
 def subtract(left, right):
